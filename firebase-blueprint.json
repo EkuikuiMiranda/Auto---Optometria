@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "lastTest": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "name", "email"]
+    },
+    "Test": {
+      "title": "Visual Screening Test",
+      "description": "Results of a visual screening test",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "anamnesis": { "type": "object" },
+        "acuity": { "type": "object" },
+        "refraction": { "type": "object" },
+        "reliability": { "type": "number" },
+        "condition": { "type": "string" },
+        "reportUrl": { "type": "string" }
+      },
+      "required": ["userId", "timestamp"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User profile data"
+    },
+    "tests/{testId}": {
+      "schema": "Test",
+      "description": "Screening test records"
+    }
+  }
+}

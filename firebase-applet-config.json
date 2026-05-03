@@ -1,0 +1,10 @@
+{
+  "projectId": "bpm-chat",
+  "appId": "1:286776933233:web:92304dd0843ae49fedd4d0",
+  "apiKey": "AIzaSyBkSgRMepFykaFx9FNyaUDOW_1Z32PX7BA",
+  "authDomain": "bpm-chat.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-4ede5acb-ff51-4085-825a-55483bf902e6",
+  "storageBucket": "bpm-chat.firebasestorage.app",
+  "messagingSenderId": "286776933233",
+  "measurementId": ""
+}
